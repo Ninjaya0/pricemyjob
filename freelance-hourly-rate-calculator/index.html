@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freelance Hourly Rate Calculator – What Should I Charge? | PriceMyJob</title>
+<meta name="description" content="Free freelance hourly rate calculator. Enter your income goal, expenses, taxes and time off to find the hourly and day rate you need to charge.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="../">PriceMyJob</a>
+  <nav class="top"><a href="../cleaning-price-calculator/">Cleaning</a><a href="../lawn-mowing-price-calculator/">Lawn care</a><a href="../freelance-hourly-rate-calculator/">Freelance rate</a></nav>
+</div></header>
+
+<main class="wrap">
+<h1>Freelance Hourly Rate Calculator</h1>
+<p class="lede">Work backwards from the money you want to take home to the rate you need to charge. Works for freelancers, contractors and small service businesses.</p>
+
+<form class="calc" data-calc="freelance">
+  <fieldset>
+    <div class="field"><label for="income">Take-home income you want per year ($)</label><input id="income" name="income" type="number" min="0" step="1000" value="60000"></div>
+    <div class="field"><label for="expenses">Business expenses per year ($)</label><input id="expenses" name="expenses" type="number" min="0" step="500" value="6000"><small>Software, equipment, insurance, phone, travel, fees</small></div>
+    <div class="row2">
+      <div class="field"><label for="tax">Taxes (% of revenue)</label><input id="tax" name="tax" type="number" min="0" max="90" value="25"></div>
+      <div class="field"><label for="weeksOff">Weeks off per year</label><input id="weeksOff" name="weeksOff" type="number" min="0" max="52" value="6"><small>Holidays, sick days, vacation</small></div>
+    </div>
+    <div class="field"><label for="hoursWeek">Billable hours per week</label><input id="hoursWeek" name="hoursWeek" type="number" min="0" value="25"><small>Hours you can charge for, not hours you work. Admin, sales and email don't count.</small></div>
+  </fieldset>
+  <div class="results" aria-live="polite">
+    <h2>Charge at least</h2>
+    <div class="big"><span data-out="rate" data-fmt="money">–</span><span style="font-size:20px"> /hour</span></div>
+    <div class="stat"><span>Day rate (5-day week)</span><b data-out="day" data-fmt="money0">–</b></div>
+    <div class="stat"><span>Revenue needed per month</span><b data-out="monthly" data-fmt="money0">–</b></div>
+    <div class="stat"><span>Revenue needed per year</span><b data-out="needed" data-fmt="money0">–</b></div>
+    <div class="stat"><span>Billable hours per year</span><b data-out="billable" data-fmt="int">–</b></div>
+  </div>
+</form>
+
+<div class="ad-slot"></div>
+
+<h2>How this calculator works</h2>
+<p>First it adds your income goal and your business expenses. Then it grosses that up for taxes: if 25% of revenue goes to tax, you need to earn the total divided by 0.75. Finally it divides by the hours you can actually bill in a year: billable hours per week times the weeks you work.</p>
+<p>The result is your minimum rate, the price where you just reach your goal. Most freelancers add a margin on top for slow months and for clients who pay late.</p>
+
+<h2>Why billable hours matter most</h2>
+<p>New freelancers often divide their income goal by 40 hours a week and 52 weeks. That rate is far too low. Finding clients, writing proposals, invoicing and learning take a large share of the week, and nobody pays for them. Many full-time freelancers bill 20 to 30 hours a week. Try changing the billable hours above and watch how much the rate moves.</p>
+
+<h2>Common questions</h2>
+<details><summary>Should I quote hourly or per project?</summary><p>Per project is often better for you and the client. Estimate the hours, multiply by this rate, add a buffer of 10–20% for surprises, and quote that fixed price.</p></details>
+<details><summary>What tax rate should I use?</summary><p>It depends on your country, income and expenses. Use the rate you paid last year, or ask a local accountant. When unsure, a higher number is safer.</p></details>
+<details><summary>What if this rate is higher than the market pays?</summary><p>Then lower your expenses, raise your billable hours by finding steadier clients, or specialize in work that pays more. Charging below this rate means not reaching your goal.</p></details>
+</main>
+
+<footer class="site"><div class="wrap">
+  <a href="../">All calculators</a><a href="../about.html">About</a><a href="../privacy.html">Privacy</a>
+  <p>Estimates only. Not tax or financial advice.</p>
+</div></footer>
+<script src="../assets/calc.js"></script>
+</body>
+</html>
