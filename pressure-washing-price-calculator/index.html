@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pressure Washing Price Calculator – How Much to Charge | PriceMyJob</title>
+<meta name="description" content="Free pressure washing price calculator. Enter square feet of driveway, siding and deck to get a job price, labor hours, chemical cost and price per square foot.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="../">PriceMyJob</a>
+  <nav class="top"><a href="../">All calculators</a></nav>
+</div></header>
+
+<main class="wrap">
+<h1>Pressure Washing Price Calculator</h1>
+<p class="lede">Price a pressure washing or soft washing job from the surfaces you'll clean. Change any yellow box and the price updates as you type.</p>
+
+<form class="calc" data-calc="pressure">
+  <fieldset>
+    <div class="field"><label for="concrete">Driveway, patio, sidewalk (sq ft)</label><input id="concrete" name="concrete" type="number" min="0" step="50" value="1000"><small>A two-car driveway is about 400–600 sq ft</small></div>
+    <div class="field"><label for="siding">House siding, soft wash (sq ft)</label><input id="siding" name="siding" type="number" min="0" step="100" value="0"><small>Rough guide: house footprint perimeter × wall height</small></div>
+    <div class="field"><label for="deck">Wood deck or fence (sq ft)</label><input id="deck" name="deck" type="number" min="0" step="25" value="0"></div>
+    <div class="row2">
+      <div class="field"><label for="rate">Your hourly rate ($)</label><input id="rate" name="rate" type="number" min="0" value="75"></div>
+      <div class="field"><label for="setup">Setup and cleanup (min)</label><input id="setup" name="setup" type="number" min="0" value="30"></div>
+    </div>
+    <div class="field"><label for="minPrice">Minimum job price ($)</label><input id="minPrice" name="minPrice" type="number" min="0" value="150"></div>
+  </fieldset>
+  <div class="results" aria-live="polite">
+    <h2>Job price</h2>
+    <div class="big" data-out="price" data-fmt="money">–</div>
+    <div class="stat"><span>Labor hours</span><b data-out="hrs" data-fmt="hrs">–</b></div>
+    <div class="stat"><span>Chemicals and detergent</span><b data-out="chem" data-fmt="money">–</b></div>
+    <div class="stat"><span>Price per sq ft</span><b data-out="perSqft" data-fmt="money">–</b></div>
+    <p class="note" data-show="raisedToMin" hidden>This job is small, so the price was raised to your minimum job price.</p>
+  </div>
+</form>
+
+<div class="ad-slot"></div>
+
+<h2>How this calculator works</h2>
+<p>Each surface is cleaned at a different speed. The calculator assumes about 600 square feet an hour for concrete with a surface cleaner, 1,000 square feet an hour for soft washing siding, and 400 square feet an hour for wood decks and fences, which need lower pressure and more care. Setup and cleanup time is added once per job.</p>
+<p>Chemical cost is estimated at about $8 per 1,000 square feet of concrete, $12 for siding and $15 for wood. Labor hours are multiplied by your hourly rate, chemicals are added, and the minimum job price applies to small jobs.</p>
+<p>Heavy oil stains, mold, rust and second-story siding all take longer. Raise the square footage or your rate for those jobs.</p>
+
+<h2>Pricing by the hour vs. by the square foot</h2>
+<p>Many pressure washing businesses quote per square foot, often somewhere between $0.15 and $0.50 for flat concrete depending on the area. Square-foot pricing is easy for customers to understand, but it hides how long the job really takes. This calculator starts from time and shows the price per square foot it works out to, so you can compare it with local prices and see whether your quote covers your time.</p>
+
+<h2>Common questions</h2>
+<details><summary>Should I charge more for the first cleaning?</summary><p>Yes. Surfaces that haven't been cleaned in years can take much longer. Many businesses offer a lower price for yearly repeat cleanings instead.</p></details>
+<details><summary>Do I need a minimum price?</summary><p>Yes. Loading the trailer, driving and setting up take the same time whether the job is 100 or 1,000 square feet.</p></details>
+<details><summary>What about water?</summary><p>Usually the customer provides water from an outside tap. If you bring your own, add that cost to your setup time or rate.</p></details>
+</main>
+
+<footer class="site"><div class="wrap">
+  <a href="../">All calculators</a><a href="../about.html">About</a><a href="../privacy.html">Privacy</a>
+  <p>Estimates only. Check prices against your own costs and local market.</p>
+</div></footer>
+<script src="../assets/calc.js"></script>
+</body>
+</html>

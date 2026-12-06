@@ -53,6 +53,40 @@
     };
   };
 
+  // Pressure washing: hours per surface from typical cleaning speeds (sq ft per hour).
+  C.pressure = function (i) {
+    var hrs = i.concrete / 600 + i.siding / 1000 + i.deck / 400 + i.setup / 60;
+    var chem = (i.concrete * 8 + i.siding * 12 + i.deck * 15) / 1000;
+    var area = i.concrete + i.siding + i.deck;
+    var raw = hrs * i.rate + chem;
+    var price = Math.max(raw, i.minPrice);
+    return { hrs: hrs, chem: chem, price: price, perSqft: area > 0 ? price / area : 0, raisedToMin: raw < i.minPrice };
+  };
+
+  // Window cleaning: minutes per window, scaled for upper floors, plus screens and tracks.
+  C.windows = function (i) {
+    var perWin = i.sides === 'both' ? 7 : 4;
+    var storyMult = { '1': 1, '2': 1.25, '3': 1.5 }[i.stories] || 1;
+    var min = i.count * perWin * storyMult + (i.screens ? i.count * 2 : 0) + (i.tracks ? i.count * 3 : 0) + i.setup;
+    var hrs = min / 60;
+    var raw = hrs * i.rate;
+    var price = Math.max(raw, i.minPrice);
+    return { hrs: hrs, price: price, perWindow: i.count > 0 ? price / i.count : 0, raisedToMin: raw < i.minPrice };
+  };
+
+  // Interior painting: wall (and ceiling) area, gallons of paint, labor hours.
+  C.painting = function (i) {
+    var perRoomWalls = 2 * (i.length + i.width) * i.height - i.doors * 21 - i.windows * 15;
+    var walls = Math.max(0, perRoomWalls) * i.rooms;
+    var ceiling = i.ceilings ? i.length * i.width * i.rooms : 0;
+    var area = walls + ceiling;
+    var gallons = Math.ceil((area * i.coats) / 350);
+    var paint = gallons * i.gallonCost * (1 + i.markup / 100);
+    var hrs = (area * i.coats) / 150 + i.rooms * 1.5;
+    var price = hrs * i.rate + paint;
+    return { walls: walls, area: area, gallons: gallons, paint: paint, hrs: hrs, price: price };
+  };
+
   root.PriceCalc = C;
   if (typeof module !== 'undefined' && module.exports) module.exports = C;
 

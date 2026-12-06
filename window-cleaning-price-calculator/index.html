@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Window Cleaning Price Calculator – How Much to Charge | PriceMyJob</title>
+<meta name="description" content="Free window cleaning price calculator. Enter number of windows, inside or outside, number of stories and extras to get a job price and price per window.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="../">PriceMyJob</a>
+  <nav class="top"><a href="../">All calculators</a></nav>
+</div></header>
+
+<main class="wrap">
+<h1>Window Cleaning Price Calculator</h1>
+<p class="lede">Price a residential window cleaning job from the number of windows and how high they are. Change any yellow box and the price updates as you type.</p>
+
+<form class="calc" data-calc="windows">
+  <fieldset>
+    <div class="row2">
+      <div class="field"><label for="count">Number of windows</label><input id="count" name="count" type="number" min="0" value="20"><small>Count each standard window once</small></div>
+      <div class="field"><label for="sides">Which sides</label>
+        <select id="sides" name="sides"><option value="out">Outside only</option><option value="both">Inside and outside</option></select></div>
+    </div>
+    <div class="field"><label for="stories">Tallest floor with windows</label>
+      <select id="stories" name="stories"><option value="1">1 story</option><option value="2" selected>2 stories (+25% time)</option><option value="3">3 stories (+50% time)</option></select></div>
+    <div class="field checks"><span class="label">Extras</span>
+      <label><input type="checkbox" name="screens"> Clean screens (+2 min per window)</label>
+      <label><input type="checkbox" name="tracks"> Clean tracks and sills (+3 min per window)</label>
+    </div>
+    <div class="row2">
+      <div class="field"><label for="rate">Your hourly rate ($)</label><input id="rate" name="rate" type="number" min="0" value="60"></div>
+      <div class="field"><label for="setup">Setup and travel (min)</label><input id="setup" name="setup" type="number" min="0" value="15"></div>
+    </div>
+    <div class="field"><label for="minPrice">Minimum job price ($)</label><input id="minPrice" name="minPrice" type="number" min="0" value="120"></div>
+  </fieldset>
+  <div class="results" aria-live="polite">
+    <h2>Job price</h2>
+    <div class="big" data-out="price" data-fmt="money">–</div>
+    <div class="stat"><span>Labor hours</span><b data-out="hrs" data-fmt="hrs">–</b></div>
+    <div class="stat"><span>Price per window</span><b data-out="perWindow" data-fmt="money">–</b></div>
+    <p class="note" data-show="raisedToMin" hidden>This job is small, so the price was raised to your minimum job price.</p>
+  </div>
+</form>
+
+<div class="ad-slot"></div>
+
+<h2>How this calculator works</h2>
+<p>The calculator assumes about 4 minutes to clean the outside of a standard window with a squeegee, and about 7 minutes for both sides. Windows on a second story take 25% longer because of ladders or water-fed poles, and third-story windows 50% longer. Screens add about 2 minutes per window and tracks and sills about 3 minutes.</p>
+<p>The total time is multiplied by your hourly rate, and the minimum job price applies to small homes. The price per window is shown so you can compare with prices in your area.</p>
+<p>Large picture windows, French panes with many small glass sections and very dirty glass all take longer. Count a large or divided window as two or three standard windows.</p>
+
+<h2>Per-window or per-job pricing?</h2>
+<p>Customers often ask "how much per window?", and many window cleaners quote a price per pane. Starting from time makes sure your per-window price covers ladders, upper floors and extras. Once you know your per-window price for a typical home, you can quote quickly over the phone and use this calculator for unusual jobs.</p>
+
+<h2>Common questions</h2>
+<details><summary>Should I offer a discount for regular cleaning?</summary><p>Windows cleaned every few months are faster to clean, so a 10–15% discount for scheduled service is common and keeps customers coming back.</p></details>
+<details><summary>Is inside cleaning worth offering?</summary><p>Yes. It nearly doubles the job value, and it's the part most customers find hardest to do themselves.</p></details>
+<details><summary>How do I count windows quickly?</summary><p>Ask the customer for a photo of each side of the house, or count them from the street before quoting.</p></details>
+</main>
+
+<footer class="site"><div class="wrap">
+  <a href="../">All calculators</a><a href="../about.html">About</a><a href="../privacy.html">Privacy</a>
+  <p>Estimates only. Check prices against your own costs and local market.</p>
+</div></footer>
+<script src="../assets/calc.js"></script>
+</body>
+</html>

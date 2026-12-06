@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interior Painting Cost Calculator – Price a Paint Job | PriceMyJob</title>
+<meta name="description" content="Free interior painting cost calculator for painters. Enter room size, coats, doors and windows to get wall area, gallons of paint, labor hours and a job price.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="../">PriceMyJob</a>
+  <nav class="top"><a href="../">All calculators</a></nav>
+</div></header>
+
+<main class="wrap">
+<h1>Interior Painting Cost Calculator</h1>
+<p class="lede">Price an interior paint job from the room size: wall area, gallons of paint, labor hours and the total. Change any yellow box and the price updates as you type.</p>
+
+<form class="calc" data-calc="painting">
+  <fieldset>
+    <div class="row2">
+      <div class="field"><label for="length">Room length (ft)</label><input id="length" name="length" type="number" min="0" value="14"></div>
+      <div class="field"><label for="width">Room width (ft)</label><input id="width" name="width" type="number" min="0" value="12"></div>
+    </div>
+    <div class="row2">
+      <div class="field"><label for="height">Wall height (ft)</label><input id="height" name="height" type="number" min="0" step="0.5" value="8"></div>
+      <div class="field"><label for="rooms">Rooms this size</label><input id="rooms" name="rooms" type="number" min="1" value="1"></div>
+    </div>
+    <div class="row2">
+      <div class="field"><label for="doors">Doors per room</label><input id="doors" name="doors" type="number" min="0" value="1"></div>
+      <div class="field"><label for="windows">Windows per room</label><input id="windows" name="windows" type="number" min="0" value="2"></div>
+    </div>
+    <div class="row2">
+      <div class="field"><label for="coats">Coats</label><input id="coats" name="coats" type="number" min="1" value="2"></div>
+      <div class="field checks"><span class="label">Ceiling</span><label><input type="checkbox" name="ceilings"> Paint ceilings too</label></div>
+    </div>
+    <div class="row2">
+      <div class="field"><label for="rate">Your hourly rate ($)</label><input id="rate" name="rate" type="number" min="0" value="50"></div>
+      <div class="field"><label for="gallonCost">Paint cost per gallon ($)</label><input id="gallonCost" name="gallonCost" type="number" min="0" value="40"></div>
+    </div>
+    <div class="field"><label for="markup">Markup on paint (%)</label><input id="markup" name="markup" type="number" min="0" value="20"></div>
+  </fieldset>
+  <div class="results" aria-live="polite">
+    <h2>Job price</h2>
+    <div class="big" data-out="price" data-fmt="money">–</div>
+    <div class="stat"><span>Area to paint</span><b><span data-out="area" data-fmt="int">–</span> sq ft</b></div>
+    <div class="stat"><span>Paint needed</span><b><span data-out="gallons" data-fmt="int">–</span> gal</b></div>
+    <div class="stat"><span>Paint charged</span><b data-out="paint" data-fmt="money">–</b></div>
+    <div class="stat"><span>Labor hours</span><b data-out="hrs" data-fmt="hrs">–</b></div>
+  </div>
+</form>
+
+<div class="ad-slot"></div>
+
+<h2>How this calculator works</h2>
+<p>Wall area is the room's perimeter times the wall height, minus about 21 square feet for each door and 15 for each window. Ceilings add length times width when you tick the box. Paint is estimated at 350 square feet per gallon per coat, rounded up to whole gallons, and charged at your cost plus your markup.</p>
+<p>Labor assumes about 150 square feet an hour per coat, including cutting in, plus 1.5 hours per room for moving furniture, masking, patching small holes and cleanup. Labor hours times your hourly rate, plus paint, gives the price.</p>
+<p>Dark colors over light ones, fresh drywall, textured walls and lots of trim all take more time and paint. Add a coat or raise your rate for those jobs.</p>
+
+<h2>Should painters mark up paint?</h2>
+<p>Most painting businesses do. You spend time choosing, buying and carrying the paint, and you take the risk of leftovers and wrong tints. A markup of 10–30% on materials is common. If you'd rather keep materials at cost, set the markup to 0 and charge a little more per hour.</p>
+
+<h2>Common questions</h2>
+<details><summary>How many coats do I need?</summary><p>Two coats is the standard for an even finish. One coat can work when repainting the same color; a dramatic color change may need three or a primer.</p></details>
+<details><summary>Does this include trim and doors?</summary><p>No, only walls and optional ceilings. Price painted trim, doors and cabinets separately, by the piece or by the linear foot.</p></details>
+<details><summary>How accurate is the paint amount?</summary><p>It's a good starting estimate. Check the coverage on your paint can, since it varies by brand and surface, and round up.</p></details>
+</main>
+
+<footer class="site"><div class="wrap">
+  <a href="../">All calculators</a><a href="../about.html">About</a><a href="../privacy.html">Privacy</a>
+  <p>Estimates only. Check prices against your own costs and local market.</p>
+</div></footer>
+<script src="../assets/calc.js"></script>
+</body>
+</html>
